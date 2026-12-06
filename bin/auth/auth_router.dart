@@ -43,7 +43,7 @@ class AuthRouter {
       } catch (e) {
         return Response(400,
             body: json.encode(
-                ResponseDto(status: "fail", msg: "${e.toString()}").toJson()));
+                ResponseDto(status: "fail", msg: e.toString()).toJson()));
       }
     });
 
@@ -127,6 +127,6 @@ class AuthRouter {
     //       }),
     //       headers: {"Content-Type": "application/json"});
     // });
-    return router;
+    return router.call;
   }
 }

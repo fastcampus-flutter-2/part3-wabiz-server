@@ -1,4 +1,3 @@
-import 'dart:ffi';
 import 'dart:io';
 
 import 'package:logging/logging.dart';
@@ -6,7 +5,6 @@ import 'package:path/path.dart';
 import 'package:shelf/shelf.dart';
 import 'package:shelf/shelf_io.dart';
 import 'package:shelf_cors_headers/shelf_cors_headers.dart';
-import 'package:sqlite3/open.dart';
 import 'package:sqlite3/sqlite3.dart';
 
 import 'auth/auth_router.dart';
@@ -22,20 +20,11 @@ import 'router/api_router.dart';
 
 final log = Logger('Wabiz-Server');
 
-DynamicLibrary _openOnLinux() {
-  final scriptDir = File(Platform.script.toFilePath()).parent;
-  final libraryNextToScript = File(join(scriptDir.path, 'libsqlite3.so'));
-  return DynamicLibrary.open(libraryNextToScript.path);
-}
-
 void main(List<String> args) async {
   Logger.root.level = Level.ALL;
   Logger.root.onRecord.listen((record) {
     print('${record.level.name}: ${record.time}: ${record.message}');
   });
-  if (Platform.isLinux) {
-    open.overrideFor(OperatingSystem.linux, _openOnLinux);
-  }
   Database? db;
   if (Platform.isLinux) {
     log.info("Platform.isLinux");

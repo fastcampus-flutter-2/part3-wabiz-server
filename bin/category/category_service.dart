@@ -86,7 +86,7 @@ class CategoryService {
           LEFT JOIN project_image ON project.id = project_image.project_id
           """;
     var subSql = "";
-    print("projectTypeId: ${projectTypeId}");
+    print("projectTypeId: $projectTypeId");
 
     if (projectTypeId == "best") {
       subSql = """

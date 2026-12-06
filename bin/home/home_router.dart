@@ -26,6 +26,6 @@ class HomeRouter {
     final router = Router();
 
     router.get("/home", _getProjects);
-    return router;
+    return router.call;
   }
 }

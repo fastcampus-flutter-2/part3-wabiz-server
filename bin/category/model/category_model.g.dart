@@ -25,7 +25,8 @@ _CategoryItemModel _$CategoryItemModelFromJson(Map<String, dynamic> json) =>
       totalFunded: (json['total_funded'] as num?)?.toInt(),
       category: json['category'] as String?,
       projectType: json['project_type'] as String?,
-      image: (json['image'] as List<dynamic>?)
+      image:
+          (json['image'] as List<dynamic>?)
               ?.map((e) => (e as num).toInt())
               .toList() ??
           const [],

@@ -5,6 +5,14 @@ configured to enable running with [Docker](https://www.docker.com/).
 
 This sample code handles HTTP GET requests to `/` and `/echo/<message>`
 
+## 개발 환경
+
+- **Flutter / Dart SDK**: Flutter 3.50.1 / Dart 3.14.0 (`sdk: ^3.14.0`)
+
+## 업데이트 내역
+
+- **2026-12-06**: Flutter 3.50.1 / Dart 3.14.0 SDK 최신화, `sqlite3` 3.9.2 / `freezed` 4.0.3 등 주요 패키지 업그레이드 및 코드 재생성 완료. 자세한 내역은 [CHANGELOG.md](./CHANGELOG.md)를 참고하세요.
+
 
 # Running the sample
 

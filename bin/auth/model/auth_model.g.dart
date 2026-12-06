@@ -7,11 +7,11 @@ part of 'auth_model.dart';
 // **************************************************************************
 
 _AuthModel _$AuthModelFromJson(Map<String, dynamic> json) => _AuthModel(
-      id: (json['id'] as num?)?.toInt(),
-      email: json['email'] as String?,
-      password: json['password'] as String?,
-      username: json['username'] as String?,
-    );
+  id: (json['id'] as num?)?.toInt(),
+  email: json['email'] as String?,
+  password: json['password'] as String?,
+  username: json['username'] as String?,
+);
 
 Map<String, dynamic> _$AuthModelToJson(_AuthModel instance) =>
     <String, dynamic>{

@@ -26,7 +26,8 @@ _ProjectItemModel _$ProjectItemModelFromJson(Map<String, dynamic> json) =>
       isOpen: json['is_open'] as String?,
       category: json['category'] as String?,
       type: json['type'] as String?,
-      projectImage: (json['project_image'] as List<dynamic>?)
+      projectImage:
+          (json['project_image'] as List<dynamic>?)
               ?.map((e) => (e as num).toInt())
               .toList() ??
           const [],

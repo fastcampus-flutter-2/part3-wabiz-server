@@ -7,10 +7,10 @@ part of 'response_dto.dart';
 // **************************************************************************
 
 _ResponseDto _$ResponseDtoFromJson(Map<String, dynamic> json) => _ResponseDto(
-      status: json['status'] as String?,
-      msg: json['msg'] as String?,
-      body: json['body'] as String?,
-    );
+  status: json['status'] as String?,
+  msg: json['msg'] as String?,
+  body: json['body'] as String?,
+);
 
 Map<String, dynamic> _$ResponseDtoToJson(_ResponseDto instance) =>
     <String, dynamic>{

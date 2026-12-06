@@ -59,6 +59,6 @@ class CategoryRouter {
     router.get("/category/<category_id>", _getProjectsByCategoryId);
     router.get(
         "/category/<category_id>/<project_type_id>", _getProjectsByProjectType);
-    return router;
+    return router.call;
   }
 }

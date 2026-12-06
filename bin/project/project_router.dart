@@ -120,6 +120,6 @@ class ProjectRouter {
     router.delete("/project/<id>", _deleteProject);
     router.get("/project/user/<userId>", _getProjectByUserId);
     router.post("/project/reward/<id>", _addProjectReward);
-    return router;
+    return router.call;
   }
 }

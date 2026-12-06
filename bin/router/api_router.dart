@@ -34,7 +34,7 @@ class ApiRouter {
     return Pipeline()
         .addMiddleware(corsHeaders())
         .addMiddleware(jsonContentTypeResponse())
-        .addHandler(router);
+        .addHandler(router.call);
   }
 
   Middleware jsonContentTypeResponse() => (innerHandler) {

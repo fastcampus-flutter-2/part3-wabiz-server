@@ -14,7 +14,8 @@ _RewardItemModel _$RewardItemModelFromJson(Map<String, dynamic> json) =>
       title: json['title'] as String?,
       price: (json['price'] as num?)?.toInt(),
       description: json['description'] as String?,
-      imageRaw: (json['image_raw'] as List<dynamic>?)
+      imageRaw:
+          (json['image_raw'] as List<dynamic>?)
               ?.map((e) => (e as num).toInt())
               .toList() ??
           const [],

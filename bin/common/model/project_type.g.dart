@@ -7,10 +7,10 @@ part of 'project_type.dart';
 // **************************************************************************
 
 _ProjectType _$ProjectTypeFromJson(Map<String, dynamic> json) => _ProjectType(
-      id: (json['id'] as num?)?.toInt(),
-      type: json['type'] as String?,
-      created: json['created'] as String?,
-    );
+  id: (json['id'] as num?)?.toInt(),
+  type: json['type'] as String?,
+  created: json['created'] as String?,
+);
 
 Map<String, dynamic> _$ProjectTypeToJson(_ProjectType instance) =>
     <String, dynamic>{

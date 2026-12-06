@@ -1,8 +1,6 @@
-import 'dart:typed_data';
 
 import 'package:freezed_annotation/freezed_annotation.dart';
 
-import '../../common/model/costom_converter.dart';
 
 part 'project_model.freezed.dart';
 

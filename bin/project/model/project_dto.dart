@@ -1,6 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
 
-import '../../common/model/project_type.dart';
 import 'project_model.dart';
 
 part 'project_dto.freezed.dart';
